@@ -5,10 +5,10 @@
     {
       "name": "infirmier.apk",
       "package": "com.infirmier.app",
-      "version_code": 207,
-      "version_name": "1.0.207",
+      "version_code": 208,
+      "version_name": "1.0.208",
       "min_sdk": 23,
-      "sha256": "5fa7924b6768bc154b49fbeb257d946be6350eed83fae88b0c835d19da1a99c5",
+      "sha256": "ae89a13ad75448e4518e80818cb3033c5633b077ae32c0663049a04f0f943c8a",
       "signing_cert_sha256": [
         "695fca75c9a176566693e500629a824abbe91786c71f005636acf73301d6045e"
       ]
